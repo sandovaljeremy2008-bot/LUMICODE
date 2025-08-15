@@ -1,0 +1,224 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+}
+
+/* Tipografía */
+h1 { font-size: 3.5em; }
+h2 { font-size: 2.7em; }
+h3 { font-size: 2em; }
+p { font-size: 1.25em; }
+ul { list-style: none; }
+li { font-size: 1.25em; }
+
+/* Botones */
+button {
+    font-size: 1.25em;
+    font-weight: bold;
+    padding: 10px 30px;
+    border-radius: 5px;
+    border: 2px solid rgba(0,0,0,0.3);
+    box-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+    color: white;
+    background-color: rgb(234, 19, 238);
+    cursor: pointer;
+}
+button:hover {
+    background-color: rgb(234, 11, 134);
+}
+
+.container {
+    max-width: 1400px;
+    margin: auto;
+    padding: 50px 12px;
+}
+
+/* Header */
+header {
+    background-color: rgb(245,245,245);
+    position: fixed;
+    width: 100%;
+    z-index: 1000;
+}
+header .logo {
+    margin: 0;
+    padding: 20px 30px;
+    font-weight: bold;
+    color: rgb(223, 7, 144);
+    font-size: 1.6em;
+}
+header .container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+header nav {
+    display: flex;
+    gap: 20px;
+}
+header a {
+    text-decoration: none;
+    font-weight: bold;
+    color: black;
+}
+header a:hover {
+    color: rgb(241, 20, 175);
+}
+
+/* Sección bienvenida */
+#bienvenida {
+    height: 90vh;
+    background-image: linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)), url("IMAGENES/bjn.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+    flex-direction: column;
+}
+
+.foto-maestro {
+  width: 200px;      /* Tamaño de la foto */
+  height: 200px;
+  border-radius: 50%; /* Circular */
+  object-fit: cover;  /* Ajusta la imagen sin deformarla */
+  margin-bottom: 15px;
+  border: 3px solid rgb(234, 19, 238); /* borde con color de acento */
+}
+
+
+
+
+
+/* Cartas */
+.programas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+}
+.carta {
+    background-color: rgba(50, 50, 50, 1);
+    color: white;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+    flex: 1 1 300px;
+    max-width: 350px;
+    text-align: center;
+}
+
+.icono-curso {
+    width: 80px;      /* tamaño del icono */
+    height: 80px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+
+
+
+
+
+
+
+
+#cronograma {
+  background-color: rgb(245, 245, 245);
+  padding: 100px 20px;
+  text-align: center;
+}
+
+#cronograma h2 {
+  font-size: 2.5em;
+  color: rgb(234, 19, 238);
+  margin-bottom: 30px;
+}
+
+.tabla-cronograma {
+  width: 100%;
+  max-width: 900px;
+  margin: auto;
+  border-collapse: collapse;
+  font-size: 1.1em;
+  background-color: white;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.tabla-cronograma th, 
+.tabla-cronograma td {
+  border: 1px solid #ddd;
+  padding: 12px 15px;
+}
+
+.tabla-cronograma th {
+  background-color: rgb(234, 19, 238);
+  color: white;
+}
+
+.tabla-cronograma tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+.tabla-cronograma tr:hover {
+  background-color: #f1f1f1;
+}
+
+/* Botón música */
+.audio-player {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+}
+
+/* Footer */
+footer {
+    background-color: rgb(230,230,230);
+    padding: 20px;
+    text-align: center;
+}
+
+#descargar-vscode {
+    padding: 50px 20px;
+    text-align: center;
+    background-color: #000; /* fondo negro */
+    color: #fff; /* texto blanco */
+}
+
+#descargar-vscode h2 {
+    font-size: 2.5em;
+    margin-bottom: 20px;
+    color: #fff;
+}
+
+#descargar-vscode p {
+    font-size: 1.2em;
+    margin-bottom: 30px;
+    color: #fff;
+}
+
+#descargar-vscode a button {
+    background-color: #007ACC;
+    color: white;
+    font-size: 1.2em;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+#descargar-vscode a button:hover {
+    background-color: #de0c91;
+}
+

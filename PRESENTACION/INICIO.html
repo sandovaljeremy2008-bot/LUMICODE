@@ -1,0 +1,180 @@
+<!DOCTYPE html> 
+
+<html lang="en"> 
+
+<head> 
+
+    <title>lUMICODE</title> 
+
+    <link rel="stylesheet" href="INICIO.CSS"> 
+
+</head> 
+
+<body> 
+
+    <header> 
+
+        <div class="container"> 
+          
+
+            <p class="logo">lUMICODE</p> 
+     
+
+            <nav> 
+
+                <a href="#somos-proya">Quienes Somos</a> 
+
+                <a href="#nuestros-programas">Nuestros Cursos</a> 
+
+                <a href="#caracteristicas">Características</a> 
+
+            </nav> 
+
+        </div> 
+
+    </header> 
+
+ 
+
+    <section id="hero"> 
+
+        <h1>Aprendé a Programar <br>con los Mejores</h1> 
+
+
+    </section> 
+
+ 
+
+  
+
+    <section id="somos-proya">
+        
+  <div class="container">
+    <img src="IMAGENES/logo.png" alt="Imagen de la sección">
+    <div class="texto">
+      <h2>Quiénes Somos</h2>
+      <p>
+      En Lumicode, nos apasiona la programación y creemos que aprender a crear con código puede transformar tu mundo. Nuestro objetivo es ofrecer un espacio donde cualquier persona, sin importar su experiencia, pueda descubrir y dominar los distintos lenguajes de programación.
+      </p>
+    </div>
+  </div>
+</section>
+
+
+ <section id="nuestros-programas"> 
+    <div class="container"> 
+        <h2>Manjeo de lenguajes</h2> 
+        <div class="programas"> 
+
+            <div class="carta">
+                <h3>HTML</h3> 
+                <p>“Es el lenguaje de marcado que define la estructura y el contenido de las páginas web. <br>Con nosotros aprenderás a organizar textos, imágenes, enlaces y más, construyendo la base sólida de cualquier proyecto digital.”</p>
+                <div class="video-box">
+                    <iframe src="https://www.youtube.com/embed/Kd5GiBcjSfY" 
+                            title="Curso HTML" 
+                            frameborder="0" 
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                            allowfullscreen>
+                    </iframe>
+                </div>
+            </div>
+
+            <div class="carta">
+                <h3>CSS</h3> 
+                <p>“Es el lenguaje que controla la apariencia y el diseño visual de un sitio. <br>Con nosotros aprenderás a aplicar colores, tipografías, fondos y animaciones”</p>
+                <div class="video-box">
+                    <iframe src="https://www.youtube.com/embed/3yM5uXp-T_0" 
+                            title="Curso CSS" 
+                            frameborder="0" 
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                            allowfullscreen>
+                    </iframe>
+                </div>
+            </div>
+
+            <div class="carta">
+                <h3>JavaScript</h3> 
+                <p>Es el lenguaje de programación que añade interactividad y dinamismo a la web.<br> Con nosotros aprenderás a crear funciones, efectos y aplicaciones completas que transformarán páginas estáticas en experiencias vivas y funcionales.</p>
+                <div class="video-box">
+                    <iframe src="https://www.youtube.com/embed/bmGPv687toc" 
+                            title="Curso JavaScript" 
+                            frameborder="0" 
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                            allowfullscreen>
+                    </iframe>
+                </div>
+            </div>
+
+        </div> 
+    </div> 
+</section>
+
+
+ 
+
+    <section id="caracteristicas"> 
+
+        <div class="container"> 
+
+            <ul> 
+                <h1>Beneficios al aprender los distintos lenguajes de programacion</h1>
+
+                <li>✔️ Desarrolla pensamiento lógico y resolución de problemas</li> 
+
+                <li>✔️ Potencia la creatividad</li> 
+
+                <li>✔️ Motivación y compromiso</li> 
+
+                <li>✔️ Aprendizaje efectivo</li> 
+
+            </ul> 
+
+        </div> 
+
+    </section> 
+
+ 
+<section id="final"> 
+  <h2>¿Listo para programar?</h2> 
+
+  <button id="botonAplicar">¡APLICÁ YA!</button> 
+
+
+  <audio id="sonidoClick" src="BOTON.mp3" preload="auto"></audio>
+</section>  
+
+<script>
+  const boton = document.getElementById("botonAplicar");  
+  const sonido = document.getElementById("sonidoClick");
+
+  boton.addEventListener("click", () => {
+    sonido.currentTime = 0; 
+    sonido.play();
+
+
+    sonido.onended = () => {
+      window.open("http://127.0.0.1:5500/REGISTRO.html", "_blank");
+    };
+
+
+    setTimeout(() => {
+      window.open("http://127.0.0.1:5500/REGISTRO.html", "_blank");
+    }, 200);
+  });
+</script>
+
+
+
+    <footer> 
+
+        <div class="container"> 
+
+            <p>&copy; LUMICODE 2025</p> 
+
+        </div> 
+
+    </footer> 
+
+</body> 
+
+</html> 

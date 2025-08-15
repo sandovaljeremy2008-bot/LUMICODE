@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página de Cursos</title>
+    <link rel="stylesheet" href="INTERFAZ.css">
+</head>
+<body>
+
+<header>
+    <div class="container">
+        <p class="logo">LUMICODE</p>
+        <nav>
+            <a href="#bienvenida">Inicio</a>
+            <a href="#cursos">Cursos</a>
+            <a href="#maestros">Maestros</a>
+            <a href="#cronograma">Cronograma</a>
+        </nav>
+    </div>
+</header>
+
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página de Cursos</title>
+    <link rel="stylesheet" href="INTERFAZ.css">
+</head>
+<body>
+
+<header>
+    <div class="container">
+        <p class="logo">LUMICODE</p>
+        <nav>
+            <a href="#bienvenida">Inicio</a>
+            <a href="#cursos">Cursos</a>
+            <a href="#maestros">Maestros</a>
+            <a href="#cronograma">Cronograma</a>
+        </nav>
+    </div>
+</header>
+
+<section id="bienvenida">
+    <div class="container">
+        <h1>Bienvenido a LUMICODE</h1>
+        <p>Aprende los lenguajes de programación más importantes con nosotros.</p>
+        <button onclick="document.getElementById('cursos').scrollIntoView({behavior: 'smooth'})">
+            Ver Cursos
+        </button>
+    </div>
+</section>
+
+
+<section id="cursos">
+    <div class="container">
+        <h2>Guia de Lenguajes</h2>
+        <div class="programas">
+
+ 
+            <div class="carta">
+                <img src="https://cdn-icons-png.flaticon.com/512/732/732212.png" alt="HTML Icon" class="icono-curso">
+                <h3>HTML</h3>
+                <p>Aprende a estructurar páginas web.</p>
+                <a href="https://developer.mozilla.org/es/docs/Web/HTML/Guides/Content_categories" target="_blank">
+                    <button>Ver más</button>
+                </a>
+            </div>
+
+          
+            <div class="carta">
+                <img src="https://cdn-icons-png.flaticon.com/512/732/732190.png" alt="CSS Icon" class="icono-curso">
+                <h3>CSS</h3>
+                <p>Diseña páginas web atractivas y responsivas.</p>
+                <a href="https://developer.mozilla.org/es/docs/Learn_web_development/Getting_started/Your_first_website/Styling_the_content" target="_blank">
+                    <button>Ver más</button>
+                </a>
+            </div>
+
+           
+            <div class="carta">
+                <img src="https://cdn-icons-png.flaticon.com/512/5968/5968292.png" alt="JavaScript Icon" class="icono-curso">
+                <h3>JavaScript</h3>
+                <p>Dale vida e interactividad a tus proyectos.</p>
+                <a href="https://developer.mozilla.org/es/docs/Learn/JavaScript/First_steps" target="_blank">
+                    <button>Ver más</button>
+                </a>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<section id="maestros">
+    <div class="container">
+        <h2>Conoce a Nuestros Maestros</h2>
+        <div class="programas">
+            <div class="carta">
+                <img src="IMAGENES/FOTOO.jpg" alt="Foto Juan Pérez" class="foto-maestro">
+                <h3>Jeremy Sandoval</h3>
+                <p>Experto en desarrollo web .</p>
+            </div>
+            <div class="carta">
+                <img src="IMAGENES/FOTO.jpg"Foto María López class="foto-maestro">
+                <h3>Antony Batahona</h3>
+                <p>Especialista en diseño y animaciones web.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+</body>
+</html>
+
+
+
+<section id="cronograma">
+  <div class="container">
+    <h2>Cronograma</h2>
+    <table class="tabla-cronograma">
+      <thead>
+        <tr>
+          <th>Día</th>
+          <th>Hora</th>
+          <th>Actividad</th>
+          <th>Asignatura</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Lunes</td>
+          <td>08:00 - 10:00</td>
+          <td>Introducción a HTML y CSS</td>
+           <td>Prof.Jeremy</td>
+        </tr>
+        <tr>
+          <td>Martes</td>
+          <td>08:00 - 10:00</td>
+          <td>JavaScript Básico</td>
+           <td>Prof.Antony</td>
+        </tr>
+        <tr>
+          <td>Miércoles</td>
+          <td>08:00 - 10:00</td>
+          <td>Diseños Avanzados con CSS</td>
+           <td>Prof.Antony</td>
+        </tr>
+        <tr>
+          <td>Jueves</td>
+          <td>08:00 - 10:00</td>
+          <td>Proyectos Prácticos</td>
+           <td>RProf.Jeremy</td>
+        </tr>
+        <tr>
+          <td>Viernes</td>
+          <td>08:00 - 10:00</td>
+          <td>Repaso y Evaluación</td>
+           <td>Prof.Jeremy</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+
+
+<div class="audio-player">
+    <audio id="musica" src="ENTRE.mp3" loop></audio>
+    <button id="btnMusica" onclick="toggleMusica()"> Reproducir Música</button>
+</div>
+
+
+<script>
+    function toggleMusica() {
+        let musica = document.getElementById("musica");
+        let btn = document.getElementById("btnMusica");
+        if (musica.paused) {
+            musica.play();
+            btn.textContent = " Pausar Música";
+        } else {
+            musica.pause();
+            btn.textContent = " Reproducir Música";
+        }
+    }
+</script>
+
+<section id="descargar-vscode">
+    <h2>Descarga Visual Studio Code</h2>
+    <p>
+        Visual Studio Code es un editor de código gratuito y potente que te ayudará a programar tus proyectos en HTML, CSS y JavaScript.
+    </p>
+    <a href="https://code.visualstudio.com/Download" target="_blank">
+        <button>Descargar VS Code para PC/Laptop</button>
+    </a>
+</section>
+
+
+</body>
+</html>

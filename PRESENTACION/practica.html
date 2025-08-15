@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Editor de Código</title>
+  <link rel="stylesheet" href="practica.css">
+</head>
+<body>
+
+<header>
+  <h1>Página Educativa y Editor en Vivo</h1>
+</header>
+
+<!-- Sección informativa -->
+<section id="informativa">
+  <h2>Aprende Programación</h2>
+  <p>
+    Aquí encontrarás información sobre HTML y CSS. HTML se utiliza para estructurar el contenido de las páginas web, mientras que CSS se encarga del estilo visual y diseño.
+    Puedes experimentar con el código en la sección de edición y ver los cambios en tiempo real.
+  </p>
+</section>
+
+<!-- Sección editor -->
+<section id="editor">
+  <div class="editor-box">
+    <h3>HTML</h3>
+    <textarea id="htmlCode">
+<h1>Hola Mundo</h1>
+<p>Este es un párrafo de prueba.</p>
+    </textarea>
+  </div>
+
+  <div class="editor-box">
+    <h3>CSS</h3>
+    <textarea id="cssCode">
+body { background-color: #fff; color: #333; }
+h1 { color: #4CAF50; }
+p { font-size: 16px; }
+    </textarea>
+  </div>
+
+  <div class="editor-box">
+    <h3>Vista Previa</h3>
+    <iframe id="preview"></iframe>
+    <button onclick="updatePreview()">Actualizar Vista</button>
+  </div>
+</section>
+
+<script>
+  function updatePreview() {
+    const html = document.getElementById('htmlCode').value;
+    const css = "<style>" + document.getElementById('cssCode').value + "</style>";
+    const previewFrame = document.getElementById('preview');
+    const preview = previewFrame.contentDocument || previewFrame.contentWindow.document;
+    preview.open();
+    preview.write(css + html);
+    preview.close();
+  }
+
+  // Inicializar vista previa al cargar
+  window.onload = updatePreview;
+</script>
+
+</body>
+</html>
